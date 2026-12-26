@@ -10,7 +10,7 @@
 # (for example `deepseek-official`), or pick one in Settings > Web search.
 - insert:
     - id: web-search-router
-      name: '@local/dsh-web-search-router'
+      name: 'plug-and-play-search'
       config:
         strategy: merge
         browser: spawn
