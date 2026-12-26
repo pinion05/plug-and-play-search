@@ -1,0 +1,23 @@
+# Plug and Play Search bundle patch.
+#
+# Inserts the provider row and repins the web seam's search provider to
+# `headless-router` so the registered provider is actually selected (the override
+# restates the whole `web` config, including `fetchProvider`). Bundles installed
+# later override earlier ones, so install this after any other search bundle.
+# Install with:
+#   plugin_manager install_bundle target=<path to this repository>
+# Switching back: set `searchProvider` on the `web` row to another provider id
+# (for example `deepseek-official`), or pick one in Settings > Web search.
+- insert:
+    - id: web-search-router
+      name: '@local/dsh-web-search-router'
+      config:
+        strategy: merge
+        browser: spawn
+        headlessMode: auto
+
+- id: web
+  name: '@deepseek-ai/dsh-web'
+  config:
+    searchProvider: headless-router
+    fetchProvider: http

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plug and Play Search (무료 웹 검색)",
+    "description": "API 키·크래딧 없이 동작하는 웹 검색 제공자입니다. 공개 검색 결과 페이지(Bing RSS·Bing·DuckDuckGo HTML·Ecosia·Yahoo, `browser: ego`면 ego-local 브라우저로 Google)를 크롤링해 순위 폴백과 엔진별 서킷 브레이커로 검색하고, 웹 씸(ctx.web)에 `headless-router` 제공자를 등록해 기본 web_search 툴이 이를 사용하게 합니다.",
+    "detail": "docs/DETAIL.md"
+  }
+}

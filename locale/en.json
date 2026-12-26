@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plug and Play Search (free web search)",
+    "description": "Web search provider that needs no API key or credits. It crawls public search result pages (Bing RSS, Bing, DuckDuckGo HTML, Ecosia, Yahoo; Google through the ego-local browser when `browser: ego`) with rank-ordered fallback and a per-engine circuit breaker, and registers the `headless-router` provider on the web seam so the built-in web_search tool uses it.",
+    "detail": "docs/DETAIL.md"
+  }
+}

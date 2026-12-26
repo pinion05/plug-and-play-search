@@ -1,0 +1,56 @@
+[
+ {
+  "method": "ego",
+  "engine": "google",
+  "q": "DeepSeek Harness dsh plugin",
+  "rep": 0,
+  "ok": false,
+  "count": 10,
+  "lat": 3638,
+  "code": 0,
+  "blocked": true,
+  "err": null,
+  "sample": [
+   "DeepSeek Harness | Explore the limits of intelligence",
+   "DeepSeek Harness: Everything is a Plugin.",
+   "DeepSeek Harness Plugins - DSH Plugin Marketplace Install"
+  ],
+  "bodylen": 604207
+ },
+ {
+  "method": "ego",
+  "engine": "google",
+  "q": "GLM-5.3 release date",
+  "rep": 0,
+  "ok": false,
+  "count": 9,
+  "lat": 4108,
+  "code": 0,
+  "blocked": true,
+  "err": null,
+  "sample": [
+   "GLM 5.3 for AI Agents: Release Date, Weights, What It Means",
+   "GLM-5.3: Frontier Coding with Emergent Cyber Capabilities",
+   "zai-org/GLM-5.3"
+  ],
+  "bodylen": 2058480
+ },
+ {
+  "method": "ego",
+  "engine": "google",
+  "q": "서울 날씨 내일",
+  "rep": 0,
+  "ok": false,
+  "count": 8,
+  "lat": 4850,
+  "code": 0,
+  "blocked": true,
+  "err": null,
+  "sample": [
+   "예보 종합 - 단기예보",
+   "수도권기상청",
+   "서울특별시, 서울시, 대한민국 시간별 날씨"
+  ],
+  "bodylen": 1651038
+ }
+]

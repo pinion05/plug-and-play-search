@@ -1,0 +1,54 @@
+{
+  "name": "plug-and-play-search",
+  "version": "0.3.0",
+  "description": "Credit-free web search for DeepSeek Harness: a ctx.web search provider that crawls Bing / DuckDuckGo / Ecosia / Yahoo (Google via a real-identity browser) with rank-ordered routing, junk filtering, a circuit breaker, and a recycled low-memory headless Chrome.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "icon.svg",
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "web-search",
+    "search-router",
+    "headless-chrome",
+    "chrome-headless-shell",
+    "duckduckgo",
+    "bing",
+    "plug-and-play",
+    "no-api-key"
+  ],
+  "author": "Myungchul Park <pinion05@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pinion05/plug-and-play-search.git"
+  },
+  "homepage": "https://github.com/pinion05/plug-and-play-search#readme",
+  "bugs": {
+    "url": "https://github.com/pinion05/plug-and-play-search/issues"
+  }
+}
